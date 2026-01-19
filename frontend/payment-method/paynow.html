@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select Payment Method | Loom</title>
+    <link rel="stylesheet" href="../assets/global.css">
+    <link rel="stylesheet" href="paynow.css">
+</head>
+<body>
+    <div class="container small">
+        <div class="checkout-container">
+            <header>
+                <a href="../pay/pay.html" class="back-link">← Back to Plans</a>
+                <h2>Payment Method</h2>
+                <div class="amount-badge">Pay <span id="final-amount">₹0</span></div>
+            </header>
+
+            <div class="payment-options">
+                <div class="method-card" onclick="selectMethod('upi')">
+                    <input type="radio" name="method" id="upi">
+                    <label for="upi">
+                        <span class="icon">📱</span>
+                        <div class="text">
+                            <strong>UPI</strong>
+                            <small>Google Pay, PhonePe, BHIM</small>
+                        </div>
+                    </label>
+                </div>
+
+                <div class="method-card" onclick="selectMethod('card')">
+                    <input type="radio" name="method" id="card">
+                    <label for="card">
+                        <span class="icon">💳</span>
+                        <div class="text">
+                            <strong>Cards</strong>
+                            <small>Credit or Debit Cards</small>
+                        </div>
+                    </label>
+                </div>
+
+                <div class="method-card" onclick="selectMethod('netbanking')">
+                    <input type="radio" name="method" id="netbanking">
+                    <label for="netbanking">
+                        <span class="icon">🏦</span>
+                        <div class="text">
+                            <strong>Net Banking</strong>
+                            <small>All Indian Banks</small>
+                        </div>
+                    </label>
+                </div>
+            </div>
+
+            <button id="final-pay-btn" disabled onclick="executePayment()">Pay Now</button>
+        </div>
+    </div>
+    <script src="paynow.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+/* Content Page Specifics */
+.content-wrapper { width: 100%; min-height: 100vh; }
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background: rgba(15, 23, 42, 0.9);
+    border-bottom: 1px solid #334155;
+    position: sticky;
+    top: 0;
+}
+
+.brand { font-size: 1.5rem; font-weight: 900; color: var(--accent); }
+#welcome-msg { margin-right: 20px; color: var(--text-dim); font-size: 0.9rem; }
+.logout-btn { width: auto; padding: 8px 16px; background: #334155; }
+
+.content-header { margin: 40px 0; }
+.content-header h1 { font-size: 2.5rem; margin-bottom: 5px; }
+
+.movie-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.movie-card {
+    background: var(--card-bg);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+    border: 1px solid #334155;
+}
+
+.movie-card:hover { transform: scale(1.05); border-color: var(--accent); }
+
+.thumbnail {
+    height: 180px;
+    background: linear-gradient(45deg, #1e293b, #334155);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: var(--text-dim);
+}
+
+.info { padding: 15px; }
+.info h3 { margin: 0; font-size: 1.1rem; }
+.info span { font-size: 0.8rem; color: var(--accent); }

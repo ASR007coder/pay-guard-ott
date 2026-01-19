@@ -1,0 +1,63 @@
+.checkout-container {
+    background: var(--card-bg);
+    padding: 30px;
+    border-radius: 24px;
+    border: 1px solid #334155;
+}
+
+header { text-align: left; margin-bottom: 30px; }
+.back-link { color: var(--accent); text-decoration: none; font-size: 0.8rem; display: block; margin-bottom: 10px; }
+
+.amount-badge {
+    background: #0f172a;
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 12px;
+    font-weight: bold;
+    color: var(--accent);
+    margin-top: 10px;
+}
+
+.payment-options {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.method-card {
+    border: 1px solid #334155;
+    border-radius: 16px;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.method-card:hover { border-color: var(--accent); background: rgba(59, 130, 246, 0.05); }
+
+/* Highlight when selected */
+.method-card.selected {
+    border-color: var(--accent);
+    background: rgba(59, 130, 246, 0.1);
+}
+
+.method-card input { margin-right: 15px; cursor: pointer; }
+
+.method-card label {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    width: 100%;
+}
+
+.icon { font-size: 1.5rem; margin-right: 15px; }
+.text strong { display: block; font-size: 1rem; }
+.text small { color: var(--text-dim); font-size: 0.8rem; }
+
+#final-pay-btn:disabled {
+    background: #475569;
+    cursor: not-allowed;
+    opacity: 0.6;
+}

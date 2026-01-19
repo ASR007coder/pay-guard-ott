@@ -1,0 +1,29 @@
+.status-card.failure .icon-circle {
+    background: #ef4444;
+    box-shadow: 0 0 20px rgba(239, 68, 68, 0.3);
+}
+
+.error-container {
+    background: rgba(239, 68, 68, 0.1);
+    border: 1px solid rgba(239, 68, 68, 0.2);
+    padding: 15px;
+    border-radius: 8px;
+    margin: 20px 0;
+    color: #f87171;
+}
+
+code { font-family: monospace; font-weight: bold; }
+
+.action-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.home-link {
+    color: var(--text-dim);
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.home-link:hover { color: var(--text); }

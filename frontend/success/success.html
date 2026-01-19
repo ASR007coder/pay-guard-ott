@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Successful | Loom</title>
+    <link rel="stylesheet" href="../assets/global.css">
+    <link rel="stylesheet" href="success.css">
+</head>
+<body>
+    <div class="container small">
+        <div class="status-card success">
+            <div class="icon-circle">✓</div>
+            <h1>Payment Received!</h1>
+            <p>Your premium access is now active. Welcome to the elite club.</p>
+            
+            <div class="receipt-box">
+                <div class="receipt-row">
+                    <span>Transaction ID</span>
+                    <strong id="tid-display">--</strong>
+                </div>
+                <div class="receipt-row">
+                    <span>Status</span>
+                    <strong class="status-tag">Verified</strong>
+                </div>
+            </div>
+
+            <button onclick="window.location.href='../content/content.html'">Start Streaming Now</button>
+        </div>
+    </div>
+
+    <script>
+        // Extract Transaction ID from URL and display it
+        const params = new URLSearchParams(window.location.search);
+        const tid = params.get('tid') || 'N/A';
+        document.getElementById('tid-display').innerText = tid;
+    </script>
+</body>
+</html>

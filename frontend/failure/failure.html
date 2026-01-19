@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Failed | Loom</title>
+    <link rel="stylesheet" href="../assets/global.css">
+    <link rel="stylesheet" href="failure.css">
+</head>
+<body>
+    <div class="container small">
+        <div class="status-card failure">
+            <div class="icon-circle">✕</div>
+            <h1>Transaction Failed</h1>
+            <p>Something went wrong during the processing of your payment.</p>
+            
+            <div class="error-container">
+                <p>Reason:</p>
+                <code id="error-msg">Insufficient Funds or Declined</code>
+            </div>
+
+            <div class="action-buttons">
+                <button onclick="window.location.href='../pay/pay.html'">Try Again</button>
+                <a href="../index.html" class="home-link">Return to Home</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const params = new URLSearchParams(window.location.search);
+        const error = params.get('error') || 'PROCESS_ERROR';
+        document.getElementById('error-msg').innerText = error.replaceAll('_', ' ');
+    </script>
+</body>
+</html>

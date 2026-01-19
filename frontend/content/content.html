@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stream Now | Loom</title>
+    <link rel="stylesheet" href="../assets/global.css">
+    <link rel="stylesheet" href="content.css">
+</head>
+<body>
+    <div class="content-wrapper">
+        <nav class="navbar">
+            <div class="brand">LOOM</div>
+            <div class="user-actions">
+                <span id="welcome-msg">Welcome!</span>
+                <button onclick="logout()" class="logout-btn">Sign Out</button>
+            </div>
+        </nav>
+
+        <main class="container">
+            <header class="content-header">
+                <h1>Featured Content</h1>
+                <p>Because you're a Premium Member</p>
+            </header>
+
+            <div class="movie-grid">
+                <div class="movie-card">
+                    <div class="thumbnail">Senior Web Dev 101</div>
+                    <div class="info">
+                        <h3>Mastering React</h3>
+                        <span>45 mins</span>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <div class="thumbnail">Architecture</div>
+                    <div class="info">
+                        <h3>System Design</h3>
+                        <span>1.2 hrs</span>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <div class="thumbnail">Cloud Computing</div>
+                    <div class="info">
+                        <h3>AWS Mastery</h3>
+                        <span>2 hrs</span>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="content.js"></script>
+</body>
+</html>
